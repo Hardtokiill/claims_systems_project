@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center py-5" style="background: linear-gradient(120deg, #007bff, #6610f2); color: white; border-radius: 15px;">
+    <h1 class="display-4 fw-bold">Welcome to the Lecturer Claims Management System</h1>
+    <p class="lead mt-3">A streamlined platform for managing, verifying, and approving lecturer claims efficiently.</p>
+    <div class="mt-4">
+        <a class="btn btn-light btn-lg me-2" href="@Url.Action("Register","Home")">Get Started</a>
+        <a class="btn btn-outline-light btn-lg" href="@Url.Action("Login","Home")">Login</a>
+    </div>
+</div>
+
+<section class="mt-5 text-center">
+    <h2 class="fw-bold mb-4">Why Use Our System?</h2>
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <div class="card border-0 shadow-sm p-3">
+                <h4>Fast Submission</h4>
+                <p>Lecturers can easily submit claims in just a few clicks, saving time and reducing paperwork.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card border-0 shadow-sm p-3">
+                <h4>Automated Verification</h4>
+                <p>Programme Coordinators and Managers can review and approve claims online efficiently.</p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card border-0 shadow-sm p-3">
+                <h4>Secure Database</h4>
+                <p>All data is securely stored using Microsoft SQL Server to ensure confidentiality and reliability.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
